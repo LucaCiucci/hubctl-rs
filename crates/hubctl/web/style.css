@@ -1,0 +1,41 @@
+body { margin: 0; }
+
+#topology {
+  overflow: auto;
+  padding: 1rem;
+}
+
+#topology svg {
+  display: block;
+  width: 100%;
+  min-width: 30rem;
+  height: auto;
+  margin: 0 auto;
+}
+
+.overlay {
+  position: sticky;
+  top: .75rem;
+  z-index: 1;
+  width: max-content;
+  max-width: calc(100% - 2.5rem);
+  margin: .75rem;
+  padding: .5rem;
+  background: Canvas;
+  border: 1px solid GrayText;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+#stats { white-space: nowrap; }
+.overlay p { margin: .35rem 0 0; overflow-wrap: anywhere; }
+#message:empty { display: none; }
+#topology [data-controllable] {
+  cursor: pointer;
+  user-select: none;
+}

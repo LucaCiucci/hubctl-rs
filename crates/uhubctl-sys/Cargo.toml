@@ -1,0 +1,22 @@
+[package]
+name = "uhubctl-sys"
+version.workspace = true
+edition.workspace = true
+description = "Raw Rust bindings to the uhubctl USB hub power control library"
+license = "MIT AND GPL-2.0-only"
+repository.workspace = true
+links = "uhubctl"
+include = [
+    "build.rs",
+    "src/lib.rs",
+    "uhubctl/uhubctl.c",
+    "uhubctl/uhubctl.h",
+    "uhubctl/COPYING",
+    "uhubctl/LICENSE",
+    "README.md"
+]
+
+[build-dependencies]
+bindgen = "0.72"
+cc = "1"
+pkg-config = "0.3"

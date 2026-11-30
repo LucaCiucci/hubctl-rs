@@ -1,0 +1,3 @@
+[submodule "crates/uhubctl-sys/uhubctl"]
+	path = crates/uhubctl-sys/uhubctl
+	url = https://github.com/LucaCiucci/uhubctl

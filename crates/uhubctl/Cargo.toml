@@ -1,0 +1,14 @@
+[package]
+name = "uhubctl"
+version.workspace = true
+edition.workspace = true
+description = "Safe Rust bindings for USB hub port power control"
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+thiserror = "2"
+uhubctl-sys = { version = "0.1.0", path = "../uhubctl-sys" }
+
+[dev-dependencies]
+anyhow = "1.0.105"

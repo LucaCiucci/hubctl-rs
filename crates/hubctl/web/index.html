@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USB Power Control</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="overlay" aria-label="Diagram controls">
+    <div class="toolbar">
+      <strong id="stats">—</strong>
+      <label for="action">Action</label>
+      <select id="action">
+        <option value="toggle">Toggle</option>
+        <option value="cycle">Cycle</option>
+        <option value="on">Turn on</option>
+        <option value="off">Turn off</option>
+      </select>
+      <label for="refresh-interval">Refresh every</label>
+      <select id="refresh-interval">
+        <option value="1">1 s</option>
+        <option value="2">2 s</option>
+        <option value="5" selected>5 s</option>
+        <option value="10">10 s</option>
+        <option value="30">30 s</option>
+      </select>
+      <button id="refresh" type="button">Refresh</button>
+      <button id="copy-mermaid" type="button" disabled>Copy Mermaid</button>
+    </div>
+    <p id="hint">Double-click a port to toggle power.</p>
+    <p id="message" role="status" aria-live="polite">Reading USB hubs…</p>
+  </aside>
+  <main id="topology" aria-label="USB topology"></main>
+</body>
+</html>

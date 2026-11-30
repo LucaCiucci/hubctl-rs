@@ -1,0 +1,21 @@
+[package]
+name = "hubctl"
+version.workspace = true
+edition.workspace = true
+rust-version = "1.95" # for merman
+description = "Command line and browser controls for USB hub port power"
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = ["server"]
+server = ["dep:axum", "dep:merman", "dep:tokio"]
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.8", optional = true, default-features = false, features = ["http1", "json", "tokio"] }
+clap = { version = "4", features = ["derive"] }
+merman = { version = "0.11", optional = true, default-features = false, features = ["diagram-flowchart", "layout-elk", "svg"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", optional = true, features = ["net", "rt-multi-thread", "signal", "sync"] }
+uhubctl = { version = "0.1.0", path = "../uhubctl" }
